@@ -147,7 +147,7 @@ SIMPLE_JWT = {
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:4200",
     "http://127.0.0.1:4200",
-    "https://finedu.netlify.app",  # Ton frontend en production
+    "https://finedu-learning.netlify.app",  # Ton frontend en production
 ]
 
 # Ou pour accepter toutes les origines en développement
